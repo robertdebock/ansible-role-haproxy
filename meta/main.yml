@@ -18,8 +18,7 @@ galaxy_info:
         - all
     - name: Ubuntu
       versions:
-        - jammy
-        - noble
+        - all
   galaxy_tags:
     - cloud
     - haproxy
