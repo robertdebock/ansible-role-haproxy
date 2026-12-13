@@ -19,6 +19,9 @@ galaxy_info:
     - name: Ubuntu
       versions:
         - all
+    - name: opensuse
+      versions:
+        - all
   galaxy_tags:
     - cloud
     - haproxy
